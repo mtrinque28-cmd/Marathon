@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>26.2 — The Marathon Chronicle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====== NAV ====== -->
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="logo-mark">26.2</span>
+      <span class="logo-text">The Marathon Chronicle</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#origin">Origin</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#records">Records</a></li>
+      <li><a href="#legends">Legends</a></li>
+      <li><a href="#majors">Majors</a></li>
+      <li><a href="#calculator">Pace Calc</a></li>
+    </ul>
+    <div class="nav-progress"><div class="nav-progress-bar" id="navProgress"></div></div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <header class="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="sun"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="kicker">490 BC → Today</p>
+      <h1 class="hero-title">
+        <span class="word">TWENTY</span>
+        <span class="word">SIX</span>
+        <span class="word">POINT</span>
+        <span class="word accent">TWO</span>
+      </h1>
+      <p class="hero-sub">
+        A journey through the most legendary distance in sport — from a soldier's
+        final breath on Greek soil to humans breaking the two-hour barrier.
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num" data-target="2625" data-decimals="0">0</div>
+          <div class="stat-label">Years since Pheidippides ran</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="42.195" data-decimals="3">0</div>
+          <div class="stat-label">Kilometers per race</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="1100000" data-decimals="0">0</div>
+          <div class="stat-label">US marathon finishers / yr</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="1.59" data-decimals="2">0</div>
+          <div class="stat-label">Sub-2hr in hours (Kipchoge)</div>
+        </div>
+      </div>
+
+      <a href="#origin" class="cta">
+        Start the Race
+        <span class="cta-arrow">↓</span>
+      </a>
+    </div>
+
+    <!-- animated runner: articulated stick figure with bent elbows + knees -->
+    <div class="runner">
+      <svg viewBox="0 0 60 80" xmlns="http://www.w3.org/2000/svg">
+        <g class="runner-body">
+          <!-- head -->
+          <circle cx="30" cy="10" r="5" />
+          <!-- torso (straight so joints sit exactly on it) -->
+          <line class="torso" x1="30" y1="15" x2="30" y2="38" />
+
+          <!-- LEFT ARM: upper arm pivots at shoulder (30,18); forearm pivots at elbow (30,28) -->
+          <g class="upper-arm a1">
+            <line x1="30" y1="18" x2="30" y2="28" />
+            <g class="forearm f1">
+              <line x1="30" y1="28" x2="30" y2="37" />
+            </g>
+          </g>
+          <!-- RIGHT ARM (opposite phase) -->
+          <g class="upper-arm a2">
+            <line x1="30" y1="18" x2="30" y2="28" />
+            <g class="forearm f2">
+              <line x1="30" y1="28" x2="30" y2="37" />
+            </g>
+          </g>
+
+          <!-- LEFT LEG: thigh pivots at hip (30,38); shin pivots at knee (30,50) -->
+          <g class="thigh t1">
+            <line x1="30" y1="38" x2="30" y2="50" />
+            <g class="shin s1">
+              <line x1="30" y1="50" x2="30" y2="62" />
+            </g>
+          </g>
+          <!-- RIGHT LEG (opposite phase) -->
+          <g class="thigh t2">
+            <line x1="30" y1="38" x2="30" y2="50" />
+            <g class="shin s2">
+              <line x1="30" y1="50" x2="30" y2="62" />
+            </g>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="track-line"></div>
+  </header>
+
+  <!-- ====== ORIGIN STORY ====== -->
+  <section id="origin" class="section origin">
+    <div class="section-head">
+      <span class="section-tag">01 / Origin</span>
+      <h2>The Run that Started It All</h2>
+    </div>
+
+    <div class="origin-grid">
+      <article class="origin-card">
+        <h3>490 BC — Battle of Marathon</h3>
+        <p>
+          After Greek hoplites defeated the Persians on the plains of Marathon,
+          a messenger named <strong>Pheidippides</strong> reportedly sprinted
+          roughly 40 km back to Athens with a single word: <em>"Nenikēkamen!"</em>
+          — "We have won!" Legend says he collapsed and died on delivery.
+        </p>
+      </article>
+
+      <article class="origin-card">
+        <h3>1896 — The Olympic Revival</h3>
+        <p>
+          Pierre de Coubertin's first modern Olympics in Athens needed a
+          dramatic finale. They built a race from Marathon to the Panathenaic
+          Stadium. A Greek water carrier named <strong>Spyridon Louis</strong>
+          won in 2:58:50 and became a national hero.
+        </p>
+      </article>
+
+      <article class="origin-card">
+        <h3>1908 — The 26.2 Mile Mystery</h3>
+        <p>
+          At the London Olympics the route was extended so the royal family
+          could watch the finish from Windsor Castle. The distance landed at
+          <strong>26 miles 385 yards</strong> — and stuck forever in 1921.
+        </p>
+      </article>
+
+      <article class="origin-card">
+        <h3>1972 — Women Arrive</h3>
+        <p>
+          Five years after <strong>Kathrine Switzer</strong> was famously
+          attacked mid-race for daring to run Boston, the AAU finally allowed
+          women officially. The women's marathon entered the Olympics in 1984.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====== TIMELINE ====== -->
+  <section id="timeline" class="section timeline-section">
+    <div class="section-head">
+      <span class="section-tag">02 / Timeline</span>
+      <h2>A Chronology of Speed</h2>
+      <p class="section-sub">Scroll the world record progression — men's marathon.</p>
+    </div>
+
+    <div class="timeline" id="timeline">
+      <!-- populated by JS -->
+    </div>
+  </section>
+
+  <!-- ====== RECORDS CHART ====== -->
+  <section id="records" class="section records">
+    <div class="section-head">
+      <span class="section-tag">03 / Records</span>
+      <h2>The Record Has Fallen 30+ Times</h2>
+      <p class="section-sub">From 2:55 in 1908 to 2:00:35 in 2023 — every red bar is a new world best.</p>
+    </div>
+
+    <div class="chart-wrap">
+      <div class="chart" id="chart"></div>
+      <div class="chart-axis">
+        <span>1908</span><span>1925</span><span>1953</span><span>1981</span><span>1999</span><span>2014</span><span>2023</span>
+      </div>
+    </div>
+
+    <div class="record-callouts">
+      <div class="callout">
+        <div class="callout-time">2:00:35</div>
+        <div class="callout-meta">Kelvin Kiptum — Chicago 2023 — Official WR</div>
+      </div>
+      <div class="callout accent-callout">
+        <div class="callout-time">1:59:40</div>
+        <div class="callout-meta">Eliud Kipchoge — INEOS 1:59 Challenge 2019 — Unofficial</div>
+      </div>
+      <div class="callout">
+        <div class="callout-time">2:09:56</div>
+        <div class="callout-meta">Ruth Chepngetich — Chicago 2024 — Women's WR</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== LEGENDS ====== -->
+  <section id="legends" class="section legends">
+    <div class="section-head">
+      <span class="section-tag">04 / Legends</span>
+      <h2>Modern Era — The Fastest Humans Alive</h2>
+    </div>
+
+    <div class="legends-grid" id="legendsGrid">
+      <!-- populated by JS -->
+    </div>
+  </section>
+
+  <!-- ====== MAJORS ====== -->
+  <section id="majors" class="section majors">
+    <div class="section-head">
+      <span class="section-tag">05 / Majors</span>
+      <h2>The Six World Marathon Majors</h2>
+      <p class="section-sub">Win all six and you join an exclusive club of finishers.</p>
+    </div>
+
+    <div class="majors-grid">
+      <div class="major" style="--c:#0f4c81"><span class="major-city">Boston</span><span class="major-year">est. 1897</span><span class="major-note">Heartbreak Hill</span></div>
+      <div class="major" style="--c:#e63946"><span class="major-city">London</span><span class="major-year">est. 1981</span><span class="major-note">Tower Bridge</span></div>
+      <div class="major" style="--c:#f4a261"><span class="major-city">Berlin</span><span class="major-year">est. 1974</span><span class="major-note">The Fast One</span></div>
+      <div class="major" style="--c:#2a9d8f"><span class="major-city">Chicago</span><span class="major-year">est. 1977</span><span class="major-note">Flat &amp; Loud</span></div>
+      <div class="major" style="--c:#264653"><span class="major-city">New York</span><span class="major-year">est. 1970</span><span class="major-note">Five Boroughs</span></div>
+      <div class="major" style="--c:#c1121f"><span class="major-city">Tokyo</span><span class="major-year">est. 2007</span><span class="major-note">Newest Major</span></div>
+    </div>
+  </section>
+
+  <!-- ====== PACE CALCULATOR ====== -->
+  <section id="calculator" class="section calc">
+    <div class="section-head">
+      <span class="section-tag">06 / Tools</span>
+      <h2>Could You Have Held That Pace?</h2>
+      <p class="section-sub">Type your marathon goal time and see what every mile and kilometer must look like.</p>
+    </div>
+
+    <div class="calc-wrap">
+      <div class="calc-input-group">
+        <div class="time-input">
+          <input type="number" id="hours" min="1" max="9" value="3" />
+          <label>hours</label>
+        </div>
+        <div class="colon">:</div>
+        <div class="time-input">
+          <input type="number" id="minutes" min="0" max="59" value="30" />
+          <label>min</label>
+        </div>
+        <div class="colon">:</div>
+        <div class="time-input">
+          <input type="number" id="seconds" min="0" max="59" value="0" />
+          <label>sec</label>
+        </div>
+      </div>
+
+      <div class="calc-result">
+        <div class="result-card">
+          <div class="result-label">Pace per mile</div>
+          <div class="result-value" id="paceMile">--:--</div>
+        </div>
+        <div class="result-card">
+          <div class="result-label">Pace per kilometer</div>
+          <div class="result-value" id="paceKm">--:--</div>
+        </div>
+        <div class="result-card">
+          <div class="result-label">Speed</div>
+          <div class="result-value" id="paceMph">-- mph</div>
+        </div>
+        <div class="result-card highlight">
+          <div class="result-label">vs. World Record</div>
+          <div class="result-value" id="vsWR">--%</div>
+        </div>
+      </div>
+
+      <div class="benchmark" id="benchmark">
+        <div class="benchmark-track">
+          <div class="benchmark-marker wr-marker">WR 2:00:35</div>
+          <div class="benchmark-marker boston-marker">Boston Qual 3:00</div>
+          <div class="benchmark-marker avg-marker">US Avg 4:30</div>
+          <div class="benchmark-you" id="benchmarkYou">YOU</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== QUOTE ====== -->
+  <section class="quote-section">
+    <blockquote>
+      <p>"No human is limited."</p>
+      <footer>— Eliud Kipchoge, after running 1:59:40</footer>
+    </blockquote>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-mark big">26.2</div>
+        <p>A love letter to the longest run in sport.</p>
+      </div>
+      <div>
+        <h4>Distance</h4>
+        <p>42.195 km<br />26 miles 385 yards<br />138,435 feet</p>
+      </div>
+      <div>
+        <h4>Sources</h4>
+        <p>World Athletics<br />IAAF archives<br />WMM official data</p>
+      </div>
+      <div>
+        <h4>Made with</h4>
+        <p>HTML · CSS · JS<br />Zero frameworks<br />A lot of caffeine</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© The Marathon Chronicle</span>
+      <span class="finish-line">— Finish Line —</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
